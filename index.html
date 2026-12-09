@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NexTopo - Quad Remesh, LOD &amp; Bake for Blender</title>
-<meta name="description" content="NexTopo for Blender: remesh messy models to clean quads, project onto a sculpt, build LOD chains and bake normal and AO maps part by part. Free version, one-time purchase, fully offline, Windows.">
+<meta name="description" content="NexTopo for Blender: remesh messy models to clean quads, project onto a sculpt, build LOD chains and bake normal and AO maps part by part. Free version, one-time purchase, fully offline. Windows, macOS and Linux.">
 <meta property="og:title" content="NexTopo - Quad Remesh, LOD &amp; Bake for Blender">
 <meta property="og:description" content="Remesh messy models to quads, project onto a sculpt, build LOD chains and bake maps. Free version included.">
 <meta property="og:image" content="https://dawczens.github.io/nextopo.github.io/media/hero-suzanne.jpg">
@@ -54,8 +54,8 @@ footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}foo
 </style></head><body>
 <header>
 <h1 class="logo">Nex<span>Topo</span></h1>
-<p class="tag">Remesh messy models to clean quads, project onto a sculpt, build LOD chains and bake normal and AO maps. One panel in Blender, a one-time purchase, fully offline. Free version on GitHub.</p>
-<div class="chips"><span>Remesh</span><span>Project</span><span>Optimize + LODs</span><span>Bake</span><span class="free">Free version</span><span>Fully offline</span></div>
+<p class="tag">Remesh messy models to clean quads, project onto a sculpt, build LOD chains and bake normal and AO maps. One panel in Blender, a one-time purchase, fully offline. <b>Windows, macOS and Linux.</b> Free version on GitHub.</p>
+<div class="chips"><span class="free">New in 1.2: macOS &amp; Linux</span><span>Remesh</span><span>Project</span><span>Optimize + LODs</span><span>Bake</span><span class="free">Free version</span><span>Fully offline</span></div>
 <!-- Replace with the product page URL once the listing is live. -->
 <div class="cta"><a class="p" href="https://superhivemarket.com/search?search=nextopo">Get it on Superhive</a><a class="s" href="https://github.com/Dawczens/nextopo.github.io/releases/latest">Download the free version</a><a class="s" href="#video">Watch the trailer</a><a class="s" href="guide.html">Full guide</a></div>
 <figure class="hero-media"><video src="media/hero-suzanne.mp4" poster="media/hero-suzanne.jpg" autoplay loop muted playsinline preload="metadata"></video><figcaption>A decimated triangle mesh (12,234 triangles) becomes clean, symmetric quads (5,429 faces). One click, target 5,000.</figcaption></figure>
@@ -66,7 +66,7 @@ footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}foo
 <div class="stat"><b>98.5 – 100 %</b>quads across our 13-model test set</div>
 <div class="stat"><b>0</b>new holes on that same test set</div>
 <div class="stat"><b>4 tools</b>Remesh · Project · LODs · Bake</div>
-<div class="stat"><b>4.2 – 5.2</b>Blender LTS versions · Windows x64</div>
+<div class="stat"><b>Win · Mac · Linux</b>one download per system · Blender 4.2 – 5.3</div>
 </div>
 <div class="steps">
 <a href="#remesh"><b>1 · Remesh</b><span>Clean quads from a sculpt, a scan or a game asset.</span></a>
@@ -81,8 +81,15 @@ footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}foo
 </section>
 
 <section id="quick-start"><h2><span class="ic">⇣</span>Quick start</h2>
-<div class="cols"><div><h3>Install</h3><ol><li>Download the zip: the full edition from Superhive, or <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">NexTopo Free from GitHub</a> (the zip under <b>Assets</b>). Don't unzip it.</li><li>In Blender go to <b>Edit → Preferences → Get Extensions</b>, open the <b>▾</b> menu at the top right and choose <b>Install from Disk…</b></li><li>Pick the zip. The engine is inside it: nothing else to install, no path to set.</li></ol>
-<p class="note">The first time the engine runs, Windows SmartScreen may warn that the program is new and unsigned. Choose <b>More info → Run anyway</b>, once.</p></div>
+<h3>Which download is yours</h3>
+<table><tr><th>Your computer</th><th>Download</th><th>Blender</th></tr>
+<tr><td><b>Windows</b> 10 or 11, 64-bit (Intel or AMD)</td><td><code>nextopo-…-windows-x64.zip</code></td><td>4.2 or newer</td></tr>
+<tr><td><b>Mac</b> with Apple silicon (M1 or newer), macOS 11+</td><td><code>nextopo-…-macos.zip</code></td><td>4.2 or newer</td></tr>
+<tr><td><b>Mac</b> with an Intel processor, macOS 11+</td><td><code>nextopo-…-macos.zip</code> (same file)</td><td>4.2 or 4.5 LTS</td></tr>
+<tr><td><b>Linux</b>, 64-bit Intel or AMD</td><td><code>nextopo-…-linux-x64.zip</code></td><td>4.2 or newer</td></tr></table>
+<p class="note">Free edition files start with <code>nextopo-free-</code>. Windows or Linux on ARM processors are not supported. Blender refuses a file made for another system and says so.</p>
+<div class="cols"><div><h3>Install</h3><ol><li>Download the zip for your system: the full edition from Superhive, or <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">NexTopo Free from GitHub</a> (under <b>Assets</b>). Don't unzip it.</li><li>In Blender go to <b>Edit → Preferences → Get Extensions</b>, open the <b>▾</b> menu at the top right and choose <b>Install from Disk…</b></li><li>Pick the zip. The engine is inside it: nothing else to install, no path to set.</li></ol>
+<p class="note"><b>First run, once:</b> the engine is not code-signed on Windows and not notarized by Apple on macOS, so the system may ask you to confirm it. Windows: <b>More info → Run anyway</b>. macOS: <b>System Settings → Privacy &amp; Security → Open Anyway</b>, then press Remesh again. Linux: nothing to confirm. On a Mac, if Safari unzipped the download, turn off <b>Safari → Settings → General → Open "safe" files after downloading</b> and download again.</p></div>
 <div><h3>First remesh</h3><ol><li>Select a mesh in <b>Object Mode</b>.</li><li>Press <kbd>N</kbd> in the 3D Viewport and open the <b>NexTopo</b> tab.</li><li>Set <b>Target Quads</b> to roughly the density you want and click <b>Remesh</b>.</li><li>The result arrives as a preview. Click <b>Accept</b> to keep it or <b>Discard</b> to throw it away.</li></ol></div></div>
 <div class="media"><img src="media/panel-idle.png" alt="The NexTopo panel on the Remesh tab" loading="lazy" style="max-width:384px"></div>
 </section>
@@ -155,19 +162,20 @@ footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}foo
 </section>
 
 <section id="faq"><h2><span class="ic">?</span>FAQ</h2>
-<details open><summary>Where do I get the free version?</summary><p>From GitHub: <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">github.com/Dawczens/nextopo.github.io/releases/latest</a>. That link always opens the newest free release; every future free version is published there. Download the zip under Assets.</p></details>
+<details open><summary>Where do I get the free version?</summary><p>From GitHub: <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">github.com/Dawczens/nextopo.github.io/releases/latest</a>. That link always opens the newest free release; every future free version is published there. Under Assets, download the zip for your system.</p></details>
 <details><summary>How is this different from Blender's built-in QuadriFlow remesh?</summary><p>The built-in remesher refuses a lot of real geometry: non-manifold input, inconsistent normals, near-duplicate vertices. NexTopo repairs the mesh first, remeshes each separate part on its own budget, previews the result before replacing anything and carries materials and shading across. Project, LODs and Bake then take the result the rest of the way to a game-ready asset.</p></details>
 <details><summary>Is it all quads?</summary><p>Almost: 98.5 to 100 % quads across our 13-model test set. The rest is a handful of other faces where the layout needs them.</p></details>
 <details><summary>Will my UVs survive?</summary><p>Plan to re-unwrap or re-bake for production. Bake gives the light mesh its own maps, and makes UVs with Smart UV Project when it has none. Materials and shading are carried over.</p></details>
 <details><summary>Does it need an internet connection?</summary><p>No: not to install, not to activate, not to run.</p></details>
 <details><summary>Is it a subscription?</summary><p>No. One-time purchase, perpetual, and you may use the results in commercial work.</p></details>
-<details><summary>macOS or Linux?</summary><p>Not in this release. Windows x64 only.</p></details>
+<details open><summary>Does it work on my Mac or on Linux?</summary><p>Yes, since 1.2.0: Windows, macOS (Apple silicon and Intel, macOS 11 or newer) and Linux (64-bit Intel or AMD). Each system has its own download, so pick the zip for your computer. On an Intel Mac use Blender 4.2 or 4.5 LTS, because Blender 5 runs only on Apple silicon. Windows and Linux on ARM processors are not supported.</p></details>
+<details><summary>macOS says it cannot open or verify nextopo_engine. Is it safe?</summary><p>The engine is not notarized by Apple, the same way it is not code-signed on Windows. Allow it once in <b>System Settings → Privacy &amp; Security → Open Anyway</b>, then press Remesh again. It runs entirely on your computer and never connects to the network.</p></details>
 <details><summary>It's slow on a huge mesh.</summary><p>Remesh time scales with the input size. Decimate a multi-million-triangle scan first (the Optimize tab does that), or be patient; progress is shown and Cancel stops it cleanly.</p></details>
 </section>
 
 <section id="compat"><h2><span class="ic">✓</span>Compatibility</h2>
-<table><tr><th>Blender</th><td>4.2 LTS through 5.2 LTS (developed and tested on 5.2)</td></tr>
-<tr><th>Platform</th><td>Windows x64 only</td></tr>
+<table><tr><th>Blender</th><td>4.2 LTS or newer. Every release is tested in Blender 4.2, 4.5, 5.2 and 5.3 on Windows and Linux, 4.2 and 5.3 on Apple silicon Macs and 4.5 on Intel Macs.</td></tr>
+<tr><th>Platform</th><td>Windows 10/11 64-bit, macOS 11+ (Apple silicon and Intel), Linux 64-bit (glibc 2.28+). One download per system.</td></tr>
 <tr><th>Format</th><td>Blender Extension (.zip) with the engine bundled, installed from disk</td></tr>
 <tr><th>Bake</th><td>Needs the Cycles render engine (built into Blender)</td></tr>
 <tr><th>Internet</th><td>Not required. No data is collected; the add-on only writes temporary mesh files for the engine.</td></tr>
@@ -180,5 +188,5 @@ footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}foo
 <p class="note">Models on this page: Suzanne (Blender), Gamepad and Horse Statue 01 (Poly Haven, CC0), Inferno Kaen katana (the author's own), a CAD bracket made for testing.</p>
 </section>
 </main>
-<footer>NexTopo 1.1.0 · © 2026 Dawid Gerula · <a href="guide.html">Full guide</a> · <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">Free version</a> · <a href="https://youtu.be/ONph2mcMSu8">Trailer</a> · Also by the author: <a href="https://dawczens.github.io/uvrectipack.github.io/">UV RectiPack</a></footer>
+<footer>NexTopo 1.2.0 · © 2026 Dawid Gerula · <a href="guide.html">Full guide</a> · <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">Free version</a> · <a href="https://youtu.be/ONph2mcMSu8">Trailer</a> · Also by the author: <a href="https://dawczens.github.io/uvrectipack.github.io/">UV RectiPack</a></footer>
 </body></html>

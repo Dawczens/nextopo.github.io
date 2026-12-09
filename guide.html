@@ -27,30 +27,37 @@ hr{display:none}
 footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}
 </style></head><body>
 <header><a href="./" class="logo">Nex<span>Topo</span></a>
-<p>User guide for NexTopo 1.1.0: install, the four tabs, every option, troubleshooting.</p>
+<p>User guide for NexTopo 1.2.0: install, the four tabs, every option, troubleshooting.</p>
 <div class="cta"><a class="p" href="https://github.com/Dawczens/nextopo.github.io/releases/latest">Download the free version</a><a class="s" href="https://youtu.be/ONph2mcMSu8">Watch the trailer</a><a class="s" href="./">Product page</a></div></header>
-<nav class="toc"><a href="#get-nextopo">Get NexTopo</a><a href="#install">Install</a><a href="#remesh">Remesh</a><a href="#project-fit-one-mesh-onto-another">Project</a><a href="#optimize-a-lighter-triangle-mesh-and-lods">Optimize</a><a href="#bake-colour-normals-and-ao-onto-a-lighter-mesh">Bake</a><a href="#troubleshooting">Troubleshooting</a><a href="#what-nextopo-does-with-your-data">What NexTopo does with your data</a></nav>
+<nav class="toc"><a href="#which-download-do-i-need">Which download do I need?</a><a href="#get-nextopo">Get NexTopo</a><a href="#install">Install</a><a href="#remesh">Remesh</a><a href="#project-fit-one-mesh-onto-another">Project</a><a href="#optimize-a-lighter-triangle-mesh-and-lods">Optimize</a><a href="#bake-colour-normals-and-ao-onto-a-lighter-mesh">Bake</a><a href="#troubleshooting">Troubleshooting</a><a href="#what-nextopo-does-with-your-data">What NexTopo does with your data</a></nav>
 <main>
-<h1 id="nextopo-1-1-0-user-guide">NexTopo 1.1.0: user guide</h1>
+<h1 id="nextopo-1-2-0-user-guide">NexTopo 1.2.0: user guide</h1>
 <p>NexTopo is four tools in one Blender panel:</p>
 <ul><li><strong>Remesh</strong> turns a mesh into clean quad topology;</li><li><strong>Project</strong> fits a light mesh onto a detailed one;</li><li><strong>Optimize</strong> makes a lighter mesh or a chain of LODs;</li><li><strong>Bake</strong> puts the detailed mesh's colour, surface detail and occlusion back onto the light one.</li></ul>
-<p>Requires <strong>Windows (x64)</strong> and Blender <strong>4.2 LTS or newer</strong> (developed and tested on 5.3). macOS and Linux are not supported.</p>
+<p>Runs on <strong>Windows, macOS and Linux</strong> with Blender <strong>4.2 LTS or newer</strong> (tested with 4.2, 4.5, 5.2 and 5.3). <strong>Each system has its own download</strong>: pick yours from the table below.</p>
 <p>Watch the 40-second trailer: <a href="https://youtu.be/ONph2mcMSu8">youtu.be/ONph2mcMSu8</a>.</p>
 <hr>
+<h2 id="which-download-do-i-need">Which download do I need?</h2>
+<div class="tbl"><table><tr><th>Your computer</th><th>Download</th><th>Blender</th></tr><tr><td><strong>Windows</strong> 10 or 11, 64-bit (Intel or AMD)</td><td><code>nextopo-&lt;version&gt;-windows-x64.zip</code></td><td>4.2 or newer</td></tr><tr><td><strong>Mac</strong> with Apple silicon (M1 or newer), macOS 11 or newer</td><td><code>nextopo-&lt;version&gt;-macos.zip</code></td><td>4.2 or newer</td></tr><tr><td><strong>Mac</strong> with an Intel processor, macOS 11 or newer</td><td><code>nextopo-&lt;version&gt;-macos.zip</code> (the same file)</td><td>4.2 or 4.5 LTS</td></tr><tr><td><strong>Linux</strong>, 64-bit Intel or AMD</td><td><code>nextopo-&lt;version&gt;-linux-x64.zip</code></td><td>4.2 or newer</td></tr></table></div>
+<p>The free edition's files start with <code>nextopo-free-</code> and are otherwise named the same way.</p>
+<ul><li><strong>Intel Macs:</strong> Blender 5 runs only on Apple silicon, so on an Intel Mac use NexTopo with Blender 4.2 LTS or 4.5 LTS.</li><li><strong>Linux:</strong> any distribution that runs Blender 4.2 works (glibc 2.28 or newer). The engine is tested on Ubuntu, Debian, Fedora, Rocky Linux and Arch.</li><li><strong>Not supported:</strong> Windows or Linux on ARM processors.</li><li><strong>Picked the wrong file?</strong> Blender refuses to install a download made for another system, and says so. Install the file for your system instead; nothing else needs undoing.</li></ul>
 <h2 id="get-nextopo">Get NexTopo</h2>
-<ul><li><strong>NexTopo (full):</strong> from the product page on Superhive. Your download is the zip <code>nextopo-&lt;version&gt;-windows-x64.zip</code>.</li><li><strong>NexTopo Free:</strong> from GitHub, at <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">github.com/Dawczens/nextopo.github.io/releases/latest</a>.<ul><li>That link always opens the newest free release, and every future free version is published there.</li><li>Download the zip <code>nextopo-free-&lt;version&gt;-windows-x64.zip</code> under <strong>Assets</strong>, not the "Source code" archives GitHub adds.</li></ul></li></ul>
+<ul><li><strong>NexTopo (full):</strong> from the product page on Superhive. Download the zip for your system (table above).</li><li><strong>NexTopo Free:</strong> from GitHub, at <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">github.com/Dawczens/nextopo.github.io/releases/latest</a>.<ul><li>That link always opens the newest free release, and every future free version is published there.</li><li>Under <strong>Assets</strong>, download the <code>nextopo-free-</code> zip for your system, not the "Source code" archives GitHub adds.</li></ul></li></ul>
 <h2 id="install">Install</h2>
 <ol><li>In Blender: <strong>Edit ▸ Preferences ▸ Get Extensions</strong>, open the <strong>▾</strong> menu at the top right and choose <strong>Install from Disk…</strong></li><li>Pick the zip you downloaded. <strong>Don't unzip it</strong>: Blender installs the extension from the zip itself.</li><li>Open the 3D viewport sidebar (<strong>N</strong> key) and pick the <strong>NexTopo</strong> tab.</li></ol>
 <p>To update, install the newer zip the same way; it replaces the old version and keeps your preferences.</p>
 <p>The engine is bundled inside the zip. Nothing else to install, and NexTopo never touches the network: no account, no activation, no phone-home.</p>
+<h3 id="macos-safari-unzipped-the-download">macOS: Safari unzipped the download</h3>
+<p>Safari opens "safe" downloads by itself and may leave a folder where the zip was. Blender needs the <strong>zip</strong>. Turn off <strong>Safari ▸ Settings ▸ General ▸ Open "safe" files after downloading</strong> and download again, or use another browser.</p>
 <h3 id="free-and-full-editions">Free and full editions</h3>
 <p>There are two downloads (see Get NexTopo above). They are the same add-on; they differ only in the engine binary inside, and neither involves a licence key.</p>
 <div class="tbl"><table><tr><th></th><th>Free</th><th>Full</th></tr><tr><td>Remesh output</td><td>up to 5,000 quads</td><td>unlimited</td></tr><tr><td>Project target</td><td>up to 10,000 vertices</td><td>unlimited</td></tr><tr><td>Everything else (repair, presets, preview, materials, symmetry, Optimize and LODs, Bake)</td><td>yes</td><td>yes</td></tr></table></div>
 <p>At or below 5,000 quads both editions produce <strong>identical output</strong>: the cap changes what you may ask for, never how it is solved. Ask for more and the free edition remeshes at 5,000 and says so in the panel.</p>
 <p>Installing the full zip replaces the free one in place; your preferences are kept. Preferences ▸ Add-ons ▸ NexTopo shows which edition is installed.</p>
-<h3 id="windows-windows-protected-your-pc">Windows: "Windows protected your PC"</h3>
-<p>The first time the engine runs, Windows SmartScreen may show a blue warning because the executable is new and not yet code-signed. Click <strong>More info ▸ Run anyway</strong>. You will only see it once.</p>
-<p>If your organisation blocks unsigned executables outright, point NexTopo at your own copy of the engine: <strong>Preferences ▸ Add-ons ▸ NexTopo ▸ Engine Executable</strong>.</p>
+<h3 id="first-run-the-system-may-ask-once">First run: the system may ask once</h3>
+<p>The engine is a separate program inside the add-on. It is not code-signed on Windows and not notarized by Apple on macOS, so the first time it runs the system may ask you to confirm it. You only do this once.</p>
+<ul><li><strong>Windows</strong> ("Windows protected your PC"): click <strong>More info ▸ Run anyway</strong>.</li><li><strong>macOS</strong> ("nextopo_engine" cannot be opened, or Apple could not verify it): open <strong>System Settings ▸ Privacy &amp; Security</strong>, scroll down to the message about nextopo_engine, click <strong>Open Anyway</strong> and confirm. Then press Remesh again.</li><li><strong>Linux:</strong> nothing to confirm.</li></ul>
+<p>If your organisation blocks unsigned programs outright, point NexTopo at your own copy of the engine: <strong>Preferences ▸ Add-ons ▸ NexTopo ▸ Engine Executable</strong>.</p>
 <hr>
 <h2 id="remesh">Remesh</h2>
 <ol><li>Select a mesh object in <strong>Object Mode</strong>.</li><li>Set <strong>Target Quads</strong> to roughly the density you want.</li><li>Press <strong>Remesh</strong>.</li></ol>
@@ -98,7 +105,9 @@ footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}
 <p><strong>Bake Base Color</strong> on the Remesh tab is the one-click version for a fresh remesh result.</p>
 <hr>
 <h2 id="troubleshooting">Troubleshooting</h2>
-<p><strong>"NexTopo engine binary not found"</strong> The install was blocked or incomplete. Reinstall the zip, or set the engine path in the add-on preferences.</p>
+<p><strong>"This NexTopo download is for Windows / macOS / Linux"</strong> You installed another system's zip. Install the download for your system (see <em>Which download do I need?</em>); it replaces the wrong one.</p>
+<p><strong>"NexTopo engine not found"</strong> The install was blocked or incomplete. Reinstall the zip, or set the engine path in the add-on preferences.</p>
+<p><strong>macOS: the remesh fails straight away and macOS shows a warning about nextopo_engine</strong> macOS blocked the engine's first run. Allow it once in <strong>System Settings ▸ Privacy &amp; Security ▸ Open Anyway</strong> (see <em>First run</em> above), then press Remesh again.</p>
 <p><strong>The face count is off from the target</strong></p>
 <ul><li>Every remesher treats the target as approximate. Flow retries toward it on its own, and on a model of many parts it may spend more quads to keep small parts intact.</li><li>On QuadriFlow or Feature-line, turn on <strong>Match Target</strong>.</li></ul>
 <p><strong>The result has folded quads (QuadriFlow / Feature-line)</strong> Turn off <strong>Keep Hard Edges</strong>, or raise its angle, and keep <strong>Repair Folds</strong> on.</p>
@@ -110,5 +119,5 @@ footer{text-align:center;padding:30px 16px;color:var(--ink2);font-size:.9rem}
 <h2 id="what-nextopo-does-with-your-data">What NexTopo does with your data</h2>
 <p>Nothing leaves your machine. The add-on writes the mesh to a temporary folder, runs the engine there as a separate program, reads the result back and deletes the folder. There is no network access anywhere in the product.</p>
 </main>
-<footer>NexTopo 1.1.0 · © 2026 Dawid Gerula · <a href="./">Product page</a> · <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">Free version</a> · <a href="mailto:dawidgerulapl@gmail.com">dawidgerulapl@gmail.com</a></footer>
+<footer>NexTopo 1.2.0 · © 2026 Dawid Gerula · <a href="./">Product page</a> · <a href="https://github.com/Dawczens/nextopo.github.io/releases/latest">Free version</a> · <a href="mailto:dawidgerulapl@gmail.com">dawidgerulapl@gmail.com</a></footer>
 </body></html>
